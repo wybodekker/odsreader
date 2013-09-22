@@ -3,6 +3,7 @@ require 'forwardable'
 require 'rubygems'
 require 'nokogiri'
 require 'nokogiri_ext'
+gem 'rubyzip', '< 1.0.0'
 require 'zip/zip'
 require 'fileutils'
 
