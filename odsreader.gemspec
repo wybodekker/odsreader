@@ -51,5 +51,3 @@ Gem::Specification.new do |spec|
     spec.add_dependency(%q<rubyzip>, [">= 0.9.1"])
   end
 end
-
-#$Id$

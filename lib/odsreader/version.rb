@@ -5,5 +5,3 @@ module Odsreader
   # The current version of this package
   VERSION = '0.0.1'
 end
-
-#$Id$

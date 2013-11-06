@@ -130,4 +130,3 @@ class OdsTest < Test::Unit::TestCase
     assert_equal :B, sheet.rows.last.cols.last.no
   end
 end
-# $Id$

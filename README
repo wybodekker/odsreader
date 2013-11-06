@@ -27,5 +27,3 @@ Derived from yalab-ruby-ods.
     new_sheet[1, :A].text = 'baz'
 
     ods.save
-
-$Id$
