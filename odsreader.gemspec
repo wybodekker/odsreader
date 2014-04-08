@@ -26,7 +26,7 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = '>= 1.9.3'
   spec.summary      = 'Report generator for ring tests for non-duplicate samples'
   spec.summary	    = 'Use OpenOffice SpreadSheet document via ruby - derived from yalab-ruby-ods'
-  spec.version      = eval("#{@thismod.capitalize}::VERSION")
+  spec.version      = eval("#{@thismod.capitalize}::Version")
   spec.has_rdoc     = true
   spec.extra_rdoc_files = 'README'
   spec.test_files = [ "test/ods_test.rb" ]

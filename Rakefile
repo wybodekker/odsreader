@@ -12,7 +12,7 @@ require 'fileutils'
 test(?d,@gemdir) or raise(RuntimeError,"#{@gemdir} does not exist!\n")
 ROOT_DIR = File.dirname(__FILE__)
 require File.join(ROOT_DIR, "/lib/#{@thismod}/version")
-VERSION = eval("#{@thismod.capitalize}::VERSION")
+Version = eval("#{@thismod.capitalize}::Version")
 
 def gemspec
   @gemspec ||= eval(File.read("#{@thismod}.gemspec"), binding, "#{@thismod}.gemspec")
@@ -31,8 +31,8 @@ def checkversion
     end
     $1
   end
-  return if VERSION == vrel && VERSION == vbin
-  puts "Error: non-matching versions - gemspec: #{VERSION} binary: #{vbin} RELEASE file: #{vrel}"
+  return if Version == vrel && Version == vbin
+  puts "Error: non-matching versions - gemspec: #{Version} binary: #{vbin} RELEASE file: #{vrel}"
   exit 1
 end
 
@@ -101,7 +101,7 @@ end
 desc "Generate rdoc documentation"
 Rake::RDocTask.new("rdoc") do |rdoc|
   rdoc.rdoc_dir = 'doc'
-  rdoc.title    = "#{@thismod.capitalize} #{VERSION} Documentation"
+  rdoc.title    = "#{@thismod.capitalize} #{Version} Documentation"
 
   # Make the README file the start page for the generated html
   rdoc.options += %w(--main README)
