@@ -3,7 +3,7 @@
 Library for reading and writing OpenOffice Document SpreadSheet(ods) files.
 Derived from yalab-ruby-ods.
 
-== Usage
+= Synopsis
 
     require 'rubygems'
     require 'odsreader'

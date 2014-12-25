@@ -3,7 +3,6 @@ require 'forwardable'
 require 'rubygems'
 require 'nokogiri'
 require 'nokogiri_ext'
-gem 'rubyzip', '< 1.0.0'
 require 'zip/zip'
 require 'fileutils'
 
@@ -237,7 +236,9 @@ class Ods
     end
 
     def attr(name)
-      @content['number-columns-' + name]
+      # wybo: was:
+      # @content.['number-columns-' + name]
+      @content.attributes['number-columns-' + name].value
     end
 
     def set_attr(name, value)

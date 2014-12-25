@@ -1,3 +1,4 @@
+#!/usr/bin/env ruby
 # -*- coding: utf-8 -*-
 require 'test/unit'
 require File.dirname(File.expand_path(__FILE__)) + '/../lib/odsreader'

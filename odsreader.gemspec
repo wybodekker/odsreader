@@ -35,19 +35,5 @@ Gem::Specification.new do |spec|
   spec.rdoc_options += %w(--main README)
   spec.rdoc_options += ['--title', "#{@thismod} #{spec.version} Documentation"]
 
-  if spec.respond_to? :specification_version then
-    current_version = Gem::Specification::CURRENT_SPECIFICATION_VERSION
-    spec.specification_version = 3
 
-    if Gem::Version.new(Gem::RubyGemsVersion) >= Gem::Version.new('1.2.0') then
-      spec.add_runtime_dependency(%q<nokogiri>, [">= 1.4.0"])
-      spec.add_runtime_dependency(%q<rubyzip>, [">= 0.9.1"])
-    else
-      spec.add_dependency(%q<nokogiri>, [">= 1.4.0"])
-      spec.add_dependency(%q<rubyzip>, [">= 0.9.1"])
-    end
-  else
-    spec.add_dependency(%q<nokogiri>, [">= 1.4.0"])
-    spec.add_dependency(%q<rubyzip>, [">= 0.9.1"])
-  end
 end
