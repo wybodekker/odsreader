@@ -1,0 +1,7 @@
+README
+Rakefile
+lib/nokogiri_ext.rb
+lib/odsreader.rb
+test/cook.ods
+test/test_all.rb
+Manifest
